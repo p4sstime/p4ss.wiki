@@ -1,6 +1,10 @@
 <code>tf_passtime_crosshair_teamcolored [0/1]</code>
 Determines whether to use teamcolored crosshair when throwing the jack.
 
+<code>tf_passtime_golden_goal [0/1]</code>
+Enables golden goal state when stalemate would happen.
+Golden goal prevents the game from ending/restarting until a team has scored a goal. The ball will keep spawning if it despawns.
+
 <code>tf_selfblast_resist_on_enemy_hit [0.0-1.0]</code>
 Determines the strength of blast resistance you get if you hit an opponent with an explosive.
 This only applies to weapons that reduce self-dmg from explosives:
