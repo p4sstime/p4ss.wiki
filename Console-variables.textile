@@ -1,7 +1,16 @@
+<code>p4ss_legacy_throw_controls [0/1]</code>
+When this is enabled use the normal/legacy pass controls; otherwise use the new controls.
+
+<code>p4ss_reverse_throw_controls [0/1]</code>
+Switches the functionality of Mouse1 and Mouse2 with the pass controls.
+
+<code>p4ss_lock_eye_to_eye_los [0/1]</code>
+Check LOS eye-to-eye when trying to lock-on.
+
 <code>tf_passtime_crosshair_teamcolored [0/1]</code>
 Determines whether to use teamcolored crosshair when throwing the jack.
 
-<code>tf_passtime_golden_goal [0/1]</code>
+<code>p4ss_golden_goal [0/1]</code>
 Enables golden goal state when stalemate would happen.
 Golden goal prevents the game from ending/restarting until a team has scored a goal. The ball will keep spawning if it despawns.
 
