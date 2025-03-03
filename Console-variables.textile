@@ -19,4 +19,4 @@ Determines the strength of blast resistance you get if you hit an opponent with 
 This only applies to weapons that reduce self-dmg from explosives:
 * gunboats
 * liberty launcher
-* air strike.
+* air strike
