@@ -1,3 +1,6 @@
+<code>p4ss_whistle_more [0/1]</code>
+When enabled allows user to whistle in more viable use cases.
+
 <code>p4ss_legacy_throw_controls [0/1]</code>
 When this is enabled use the normal/legacy pass controls; otherwise use the new controls.
 
