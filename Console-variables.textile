@@ -10,9 +10,6 @@ Switches the functionality of Mouse1 and Mouse2 with the pass controls.
 <code>p4ss_lock_eye_to_eye_los [0/1]</code>
 Check LOS eye-to-eye when trying to lock-on.
 
-<code>tf_passtime_crosshair_teamcolored [0/1]</code>
-Determines whether to use teamcolored crosshair when throwing the jack.
-
 <code>p4ss_golden_goal [0/1]</code>
 Enables golden goal state when stalemate would happen.
 Golden goal prevents the game from ending/restarting until a team has scored a goal. The ball will keep spawning if it despawns.
@@ -23,3 +20,81 @@ This only applies to weapons that reduce self-dmg from explosives:
 * gunboats
 * liberty launcher
 * air strike
+
+<code>p4ss_ball_outline_1_file [path]</code>
+Sets file path of the material for the loose ball outline (part 1 of 2) (def. "passtime/hud/passtime_ball_reticle_piece_1")
+
+<code>p4ss_ball_outline_2_file [path]</code>
+Sets file path of the material for the loose ball outline (part 2 of 2) (def. "passtime/hud/passtime_ball_reticle_piece_2")
+
+<code>p4ss_crosshair_teammate_inner [path]</code>
+Sets file path of the material for the pass crosshair (inner section) (def. "passtime/hud/passtime_ball_reticle_passlock")
+
+<code>p4ss_crosshair_teammate_outer_1 [path]</code>
+Sets file path of the material for the pass crosshair (outer section 1 of 2)  (def. "passtime/hud/passtime_ball_reticle_piece_1")
+
+<code>p4ss_crosshair_teammate_outer_2 [path]</code>
+Sets file path of the material for the pass crosshair (outer section 2 of 2)  (def. "passtime/hud/passtime_ball_reticle_piece_2")
+
+<code>p4ss_crosshair_inner_file [path]</code>
+Sets file path of the inner bounce crosshair material (def. "passtime/hud/passtime_ball_reticle_passlock")
+
+<code>p4ss_crosshair_inner_scale [float]</code>
+Sets the scale factor of the inner bounce crosshair (def. "1")
+
+<code>p4ss_crosshair_outer_file [path]</code>
+Sets file path of the outer bounce crosshair material (def. (def. "passtime/hud/passtime_ball_reticle_piece_1"))
+
+<code>p4ss_crosshair_outer_scale [float]</code>
+Sets the scale factor of the outer bounce crosshair (def. "1")
+
+<code>p4ss_crosshair_outer_spinspeed [int]</code>
+Sets the speed at which the outer bounce crosshair rotates (def. "200")
+
+<code>p4ss_crosshair_inner_r [0-255]</code>
+Sets the red value for the color of the inner bounce crosshair. (def. "255")
+
+<code>p4ss_crosshair_inner_g [0-255]</code>
+Sets the green value for the color of the inner bounce crosshair. (def. "255")
+
+<code>p4ss_crosshair_inner_b [0-255]</code>
+Sets the blue value for the color of the inner bounce crosshair. (def. "0")
+
+<code>p4ss_crosshair_inner_a [0-255]</code>
+Sets the alpha value for the color of the inner bounce crosshair. (def. "200")
+
+<code>p4ss_crosshair_outer_r [0-255]</code>
+Sets the red value for the color of the outer bounce crosshair. (def. "255")
+
+<code>p4ss_crosshair_outer_g [0-255]</code>
+Sets the green value for the color of the outer bounce crosshair. (def. "255")
+
+<code>p4ss_crosshair_outer_b [0-255]</code>
+Sets the blue value for the color of the outer bounce crosshair. (def. "0")
+
+<code>p4ss_crosshair_outer_a [0-255]</code>
+Sets the alpha value for the color of the outer bounce crosshair. (def. "200")
+
+<code>p4ss_crosshair_inner_teamcolored [0/1]</code>
+Toggles team-based color override for the inner bounce crosshair. (def. "0")
+
+<code>p4ss_crosshair_outer_teamcolored [0/1]</code>
+Toggles team-based color override for the outer bounce crosshair. (def. "1")
+
+<code>p4ss_goal_outline [bool]</code>
+Enables/disables the highlight on the enemy goal. (def. "1")
+
+<code>p4ss_teamicons [0/1]</code>
+Enables/disables the icons drawn on teammates through walls. (def. "1")
+
+<code>p4ss_teamicons_alpha [0-255]</code>
+Sets the alpha value for the icons drawn on teammates through walls. (def. "100")
+
+<code>p4ss_teamicons_red_file [path]</code>
+Sets file path of the material for icons drawn on RED players through walls. (def. "passtime/hud/passtime_teamicon_red")
+
+<code>p4ss_teamicons_blu_file [path]</code>
+Sets file path of the material for icons drawn on BLU players through walls. (def. "passtime/hud/passtime_teamicon_blue")
+
+<code>p4ss_teamicons_scale [float]</code>
+Sets scale factor of the team icons (def. "1")
