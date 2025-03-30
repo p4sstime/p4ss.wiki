@@ -43,7 +43,7 @@ Sets file path of the inner bounce crosshair material (def. "passtime/hud/passti
 Sets the scale factor of the inner bounce crosshair (def. "1")
 
 <code>p4ss_crosshair_outer_file [path]</code>
-Sets file path of the outer bounce crosshair material (def. (def. "passtime/hud/passtime_ball_reticle_piece_1"))
+Sets file path of the outer bounce crosshair material (def. "passtime/hud/passtime_ball_reticle_piece_1"))
 
 <code>p4ss_crosshair_outer_scale [float]</code>
 Sets the scale factor of the outer bounce crosshair (def. "1")
